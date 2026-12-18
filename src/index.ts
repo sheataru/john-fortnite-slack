@@ -20,10 +20,9 @@ const app = new App({
         await say(`oh kicad mmbmnmnmnm.,,.,.., i love kicad....`);
     });
 
-    app.command('/67', async ({ ack, respond }) => {
+    app.command('/67', async ({ ack, say }) => {
         await ack();
-        app.logger.info('hahaha 67 lololol');
-        await respond(`67777777 six seven sixty seven`);
+        await say(`67777777 six seven sixty seven`);
     });
 
     await app.start(process.env.PORT || 3000);
